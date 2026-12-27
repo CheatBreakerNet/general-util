@@ -82,7 +82,7 @@ public final class ColorUtil {
         }
 
         public static int colorFloat(final float red, final float green, final float blue, final float alpha) {
-            return color((int) ((double) (red * 255.0F) + 0.5), (int) ((double) (green * 255.0F) + 0.5), (int) ((double) (blue * 255.0F) + 0.5), (int) ((double) (alpha * 255.0F) + 0.5));
+            return color((int) (red * 255.0F), (int) (green * 255.0F), (int) (blue * 255.0F), (int) (alpha * 255.0F));
         }
 
         public static int lerp(final float inverse, final float delta, final int start, final int end) {
@@ -152,7 +152,7 @@ public final class ColorUtil {
         }
 
         public static int colorFloat(final float red, final float green, final float blue, final float alpha) {
-            return color((int) ((double) (red * 255.0F) + 0.5), (int) ((double) (green * 255.0F) + 0.5), (int) ((double) (blue * 255.0F) + 0.5), (int) ((double) (alpha * 255.0F) + 0.5));
+            return color((int) (red * 255.0F), (int) (green * 255.0F), (int) (blue * 255.0F), (int) (alpha * 255.0F));
         }
 
         public static int lerp(final float inverse, final float delta, final int start, final int end) {
